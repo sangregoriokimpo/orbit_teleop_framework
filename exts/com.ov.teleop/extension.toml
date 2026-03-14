@@ -1,0 +1,15 @@
+[package]
+version = "0.1.0"
+title = "Orbit Teleop"
+description = "UI to implement teleoperation of orbiting bodies"
+authors = ["SLI"]
+category = "Simulation"
+keywords = ["isaac-sim", "orbit", "controls", "ui"]
+
+# [dependencies]
+# "omni.ui" = {}
+# "omni.kit.app" = {}
+# "com.SLI.orbit.core" = {}   # IMPORTANT: depends on core
+
+[[python.module]]
+name = "com.ov.teleop"
