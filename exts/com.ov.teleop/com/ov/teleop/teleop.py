@@ -68,6 +68,11 @@ class TeleopController:
 
         if not self._armed:
             return
+        
+        b = self._svc.get_body(self._path)
+        if b is None:
+            print(f"[TeleopController] body not found: {self._path}")
+            return
 
         # for key, (axis, sign) in _KEY_MAP.items():
         #     val = self._iface.get_keyboard_value(self._kbd, key)
